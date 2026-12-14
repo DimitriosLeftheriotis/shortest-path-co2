@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: software
+title: "The Hidden Cost of Finding the Shortest Path: CO2 Emissions Across Shortest Path Algorithms in Graphs (code and data)"
+authors:
+  - family-names: Leftheriotis
+    given-names: Dimitrios
+    affiliation: "Department of Informatics, Ionian University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+# repository-code: "https://github.com/<user>/shortest-path-co2"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
+keywords:
+  - shortest path
+  - green computing
+  - CO2 emissions
+  - CodeCarbon
+  - graph algorithms
+  - NetworkX

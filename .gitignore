@@ -1,0 +1,25 @@
+# Generated graph CSVs (large; recreate with 01_generate_graphs.ipynb)
+graphs/
+
+# 10,000-node graphs are not used in the paper and exceed GitHub's file size limit
+dataframes/graph_10000nodes_*
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# CodeCarbon default output and lock files
+emissions.csv
+.codecarbon.config
+*.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
